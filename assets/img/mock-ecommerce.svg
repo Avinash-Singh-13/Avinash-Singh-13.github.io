@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe3c4"/><stop offset="1" stop-color="#ffb98a"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9e2ff"/><stop offset="1" stop-color="#9fb4ff"/></linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d6f5e6"/><stop offset="1" stop-color="#8fe0bb"/></linearGradient>
+    <linearGradient id="ai" x1="0" x2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#2550ff"/></linearGradient>
+  </defs>
+  <rect x="16" y="20" width="448" height="320" rx="18" fill="#fff"/>
+  <path d="M16 38a18 18 0 0 1 18-18h412a18 18 0 0 1 18 18v14H16z" fill="#f1f2f6"/>
+  <circle cx="36" cy="37" r="5" fill="#ff5f57"/><circle cx="52" cy="37" r="5" fill="#febc2e"/><circle cx="68" cy="37" r="5" fill="#28c840"/>
+  <rect x="150" y="29" width="180" height="16" rx="8" fill="#fff"/>
+  <text x="36" y="82" font-size="15" font-weight="800" fill="#111">ShopSense</text>
+  <rect x="290" y="68" width="152" height="24" rx="12" fill="url(#ai)"/>
+  <text x="366" y="84" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">✦ AI picks for you</text>
+  <g>
+    <rect x="36" y="106" width="126" height="150" rx="12" fill="#f7f7fa"/><rect x="46" y="116" width="106" height="84" rx="9" fill="url(#g1)"/>
+    <text x="48" y="220" font-size="11" font-weight="600" fill="#111">Running shoes</text><text x="48" y="238" font-size="12" font-weight="800" fill="#111">₹2,499</text>
+    <rect x="177" y="106" width="126" height="150" rx="12" fill="#f7f7fa" stroke="#2550ff" stroke-width="2"/><rect x="187" y="116" width="106" height="84" rx="9" fill="url(#g2)"/>
+    <rect x="193" y="122" width="58" height="16" rx="8" fill="#2550ff"/><text x="222" y="134" font-size="9" font-weight="700" fill="#fff" text-anchor="middle">94% match</text>
+    <text x="189" y="220" font-size="11" font-weight="600" fill="#111">Smart watch</text><text x="189" y="238" font-size="12" font-weight="800" fill="#111">₹4,999</text>
+    <rect x="318" y="106" width="126" height="150" rx="12" fill="#f7f7fa"/><rect x="328" y="116" width="106" height="84" rx="9" fill="url(#g3)"/>
+    <text x="330" y="220" font-size="11" font-weight="600" fill="#111">Backpack</text><text x="330" y="238" font-size="12" font-weight="800" fill="#111">₹1,299</text>
+  </g>
+  <rect x="36" y="272" width="408" height="50" rx="12" fill="#0f1220"/>
+  <text x="54" y="294" font-size="11" fill="#9aa3c7">Live prediction</text>
+  <text x="54" y="311" font-size="12" font-weight="700" fill="#fff">Likely next purchase: Fitness accessories</text>
+  <g fill="#6f8cff"><rect x="356" y="300" width="8" height="12" rx="2"/><rect x="368" y="292" width="8" height="20" rx="2"/><rect x="380" y="296" width="8" height="16" rx="2"/><rect x="392" y="286" width="8" height="26" rx="2"/><rect x="404" y="290" width="8" height="22" rx="2"/><rect x="416" y="282" width="8" height="30" rx="2" fill="#a5b8ff"/></g>
+</svg>
