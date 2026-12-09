@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Avinash Singh — Software Engineer</title>
-  <meta name="description" content="Avinash Singh is a Software Engineer at Ethara AI, working on LLM evaluation harnesses, prompt engineering, multimodal AI evaluation pipelines and full-stack web development.">
+  <meta name="description" content="Avinash Singh is a Software Engineer at Ethara AI, working on LLM evaluation harnesses, RL benchmark environments for code-understanding agents, prompt engineering and full-stack web development.">
   <meta name="author" content="Avinash Singh">
   <meta property="og:title" content="Avinash Singh — Software Engineer">
   <meta property="og:description" content="LLM evaluation, prompt engineering and full-stack web apps. LeetCode Knight, top 3.69% globally.">
@@ -130,8 +130,8 @@
           <div class="work-body">
             <div class="work-meta"><span>Jun 2025 – Aug 2025</span><span>AI · E-commerce</span></div>
             <h3>E-Commerce Website with Live AI Predictions</h3>
-            <p>A responsive online store with live AI-powered product recommendations and predictions. A Python backend stores product, cart and user data in MongoDB.</p>
-            <ul class="tags"><li>Python</li><li>MongoDB</li><li>AI Recommendations</li><li>JavaScript</li><li>HTML/CSS</li></ul>
+            <p>A responsive online store with live AI recommendations using collaborative filtering and category predictions. A Flask REST API with MongoDB handles products, user accounts, cart and orders, backed by automated tests.</p>
+            <ul class="tags"><li>Python</li><li>Flask</li><li>MongoDB</li><li>Collaborative Filtering</li><li>JavaScript</li><li>HTML/CSS</li></ul>
             <div class="work-links">
               <a class="btn btn-primary btn-sm" href="projects/ecommerce-ai-recommendations.html">Read case study
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -173,10 +173,11 @@
           <div>
             <h3>Software Engineer <span>· Ethara AI</span></h3>
             <ul>
-              <li>Evaluated LLM performance on tasks using an evaluation harness, writing task specifications, test cases and automated grading checks for reproducible results.</li>
-              <li>Built and maintained multimodal AI evaluation pipelines and benchmark datasets to measure LLM performance at scale.</li>
-              <li>Benchmarked Claude, ChatGPT, Gemini, OpenAI Codex and Cursor using prompt engineering and rubric-based scoring, and authored golden reference responses as ground truth.</li>
-              <li>Performed failure-mode analysis on hallucinations, instruction-following violations and code-correctness errors, and built validation frameworks and automated test workflows to improve model robustness and reliability.</li>
+              <li>Built LLM evaluation harnesses with task specs, test suites and automated graders for reproducible scoring.</li>
+              <li>Developed multimodal evaluation pipelines and benchmark datasets for scalable model assessment.</li>
+              <li>Benchmarked Claude, GPT, Gemini, Codex and Cursor via rubric scoring against golden references.</li>
+              <li>Analysed hallucinations, instruction-following failures and code-correctness errors to build automated validation workflows.</li>
+              <li>Built Hybrid-Gym style Code Understanding RL benchmark tasks for fault localization and dependency search on mined PR chains, using Dockerized environments, hybrid pytest and LLM-as-judge rewards and pass@k calibration.</li>
             </ul>
           </div>
         </article>
@@ -206,7 +207,7 @@
         <div class="cap reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 10h4v4h-4z"/></svg></div>
           <h3>LLM &amp; AI evaluation</h3>
-          <p>Evaluation harnesses, prompt engineering, rubric-based scoring, benchmark datasets and failure-mode analysis across leading LLMs.</p>
+          <p>Evaluation harnesses, RL benchmark tasks for code understanding, rubric and LLM-as-judge scoring, benchmark datasets and failure-mode analysis across leading LLMs.</p>
         </div>
         <div class="cap reveal d1">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></div>
@@ -238,9 +239,9 @@
         <div class="skill-group reveal"><h3>Languages</h3><div class="chips"><span class="chip">Python</span><span class="chip">C++</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">SQL</span></div></div>
         <div class="skill-group reveal d1"><h3>Web development</h3><div class="chips"><span class="chip">Next.js</span><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">Flask</span><span class="chip">REST APIs</span><span class="chip">Tailwind CSS</span></div></div>
         <div class="skill-group reveal d2"><h3>Databases</h3><div class="chips"><span class="chip">MongoDB</span><span class="chip">MySQL</span></div></div>
-        <div class="skill-group reveal"><h3>AI / LLM</h3><div class="chips"><span class="chip">Prompt Engineering</span><span class="chip">LLM Evaluation Harnesses</span><span class="chip">Benchmarking</span><span class="chip">Claude</span><span class="chip">ChatGPT</span><span class="chip">Gemini</span><span class="chip">Codex</span><span class="chip">Cursor</span></div></div>
-        <div class="skill-group reveal d1"><h3>Testing &amp; QA</h3><div class="chips"><span class="chip">Model Evaluation</span><span class="chip">Automated Testing</span><span class="chip">Manual Testing</span><span class="chip">Quality Assurance</span><span class="chip">Bug Reporting</span></div></div>
-        <div class="skill-group reveal d2"><h3>Core &amp; tools</h3><div class="chips"><span class="chip">DSA</span><span class="chip">OOP</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Postman</span><span class="chip">VS Code</span><span class="chip">Render</span><span class="chip">Vercel</span></div></div>
+        <div class="skill-group reveal"><h3>AI / LLM</h3><div class="chips"><span class="chip">Prompt Engineering</span><span class="chip">LLM Evaluation Harnesses</span><span class="chip">Benchmarking</span><span class="chip">RL Environments</span><span class="chip">LLM-as-Judge</span><span class="chip">Claude</span><span class="chip">ChatGPT</span><span class="chip">Gemini</span><span class="chip">Codex</span><span class="chip">Cursor</span></div></div>
+        <div class="skill-group reveal d1"><h3>Testing &amp; QA</h3><div class="chips"><span class="chip">Pytest</span><span class="chip">Model Evaluation</span><span class="chip">Automated Testing</span><span class="chip">Manual Testing</span><span class="chip">Quality Assurance</span><span class="chip">Bug Reporting</span></div></div>
+        <div class="skill-group reveal d2"><h3>Core &amp; tools</h3><div class="chips"><span class="chip">DSA</span><span class="chip">OOP</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Docker</span><span class="chip">Postman</span><span class="chip">VS Code</span><span class="chip">Render</span><span class="chip">Vercel</span></div></div>
       </div>
     </div>
   </section>
